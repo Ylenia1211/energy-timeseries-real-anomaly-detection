@@ -15,7 +15,7 @@ I dati reali inclusi sono quelli del progetto originale:
 
 Le notebook originali sono conservate in `notebooks/`; il codice legacy utile è in `legacy/`. Il file di fetch da MongoDB è stato trasformato in un template senza credenziali hardcoded.
 
-## Results Report
+##  Report
 
 The report analyzes the real-world energy time series processed by the pipeline and discusses:
 
