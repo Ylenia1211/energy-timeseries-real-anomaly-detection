@@ -219,6 +219,5 @@ I CSV contengono misure elettriche multi-meter: tensioni, correnti, potenza, ene
 Per `TotW` è sensato usare `--agg mean`. Per colonne energetiche cumulative, valuta differenziazione o aggregazione coerente prima dell'anomaly detection.
 
 ## 8. Sicurezza credenziali
-
-Il progetto originale conteneva uno script di fetch con credenziali MongoDB in chiaro. In questa versione non vengono incluse credenziali: `legacy/fetch_template.py` usa variabili d'ambiente.
+ In questa versione non vengono incluse credenziali: `legacy/fetch_template.py` usa variabili d'ambiente.
 
